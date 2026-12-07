@@ -4696,6 +4696,30 @@ Dekhat rūp santāp ke rahiye; bhajan dekh kahi lorī. (Ref)
 ## Verse 4
 
 Sab sakhiyan, dekhan Shyām kī; sab dūt rahā dorī. (?) (Ref)`,
+    translation: `## Introduction
+
+Come along, let us go and see Shyam's picture.
+
+## Refrain
+
+Shyam's picture, Shyam's picture; Shyam's picture, to see it
+come along. Shyam's picture, come along to see it.
+
+## Verse 1
+
+On Krishna, the earring suits him; the rest of the line is unclear. (Ref)
+
+## Verse 2
+
+Under the green kadam he plays the flute; the rest of the line is unclear. (Ref)
+
+## Verse 3
+
+This line is unclear. (Ref)
+
+## Verse 4
+
+All the sakhis, to see Shyam; the rest of the line is unclear. (Ref)`,
   },
   "ramji-ki-bhagiya-sam-boodram": {
     display_order: 483,
@@ -26120,6 +26144,278 @@ White as camphor, compassion taken form
 Essence of the world, garlanded with the king of serpents
 Ever dwelling in the lotus of the heart
 I bow to Shiva, together with Bhavani`,
+  },
+  "kahawa-se-aaye-bhawani-rayendredoebe-kalpoe": {
+    title: "Kahawa se aaye Bhawani",
+    alternate_title: "Kahawa Se Aye Bhawani · Devi Sohar",
+    artist_version: "Pt. Rayendredoebe Kalpoe",
+    audio_url: "https://www.youtube.com/watch?v=qn7H2BwA2jk",
+    youtube_url: "https://www.youtube.com/watch?v=qn7H2BwA2jk",
+    thumbnail_url: "https://i.ytimg.com/vi/qn7H2BwA2jk/hqdefault.jpg",
+    cover_url: "https://i.ytimg.com/vi/qn7H2BwA2jk/hqdefault.jpg",
+    mini_cover_url: "https://i.ytimg.com/vi/qn7H2BwA2jk/hqdefault.jpg",
+    display_order: 530,
+    category_slugs: ["navratri", "durga", "hanuman", "general", "satsang", "bhajan", "devotion", "hindi"],
+    meaning:
+      "Pt. Rayendredoebe Kalpoe. The upload is titled a devi sohar. It asks where Bhawani, Mother Kali, Bhairo Baba, and Hanuman have come from, and the opening is sung three times. Purab and Pachhim are tentative readings, taken here as east and west. Garwa, nibura, and rota are still unclear against the recording, so those lines are not given a firm meaning. Listed in Navratri and Chutney Bhajan.",
+    roman_lyrics: `## Opening
+
+Kahawa se aaye Bhawani
+Kahawa se Kali Maiya
+Kahawa se Bhairo Baba ho
+Kahawa se aaye Hanuman
+Maha muni gyani ho
+
+## Opening
+
+Kahawa se aaye Bhawani
+Kahawa se Kali Maiya
+Kahawa se Bhairo Baba ho
+Kahawa se aaye Hanuman
+Maha muni gyani ho
+
+## Opening
+
+Kahawa se aaye Bhawani
+Kahawa se Kali Maiya
+Kahawa se Bhairo Baba ho
+Kahawa se aaye Hanuman
+Maha muni gyani ho
+
+## East and west
+
+Purab se aaye Bhawani
+Purab se Kali Maiya
+Purab se aaye Bhairo Baba ho
+Are, Pachhim se aaye Hanuman
+Maha muni gyani ho
+Are, Pachhim se aaye Hanuman
+Maha muni gyani ho
+
+## Offering
+
+Garwa chadhave Bhawani
+Nibura Kali Maiya, nibura Bhairo Baba ho
+Garwa chadhave Bhawani
+Nibura Kali Maiya, nibura Bhairo Baba ho
+Are, rota chadhave Hanuman
+Maha muni gyani ho
+Are, rota chadhave Hanuman
+Maha muni gyani ho`,
+    translation: `## Opening
+
+Where has Bhawani come from?
+Where has Mother Kali come from?
+Where has Bhairo Baba come from?
+Where has Hanuman come from?
+O great, wise sage.
+
+## Opening
+
+Where has Bhawani come from?
+Where has Mother Kali come from?
+Where has Bhairo Baba come from?
+Where has Hanuman come from?
+O great, wise sage.
+
+## Opening
+
+Where has Bhawani come from?
+Where has Mother Kali come from?
+Where has Bhairo Baba come from?
+Where has Hanuman come from?
+O great, wise sage.
+
+## East and west
+
+Bhawani has come from the east.
+Mother Kali has come from the east.
+Bhairo Baba has come from the east.
+Oh, Hanuman has come from the west.
+O great, wise sage.
+Oh, Hanuman has come from the west.
+O great, wise sage.
+
+## Offering
+
+An offering is made to Bhawani, but "garwa" is unclear.
+Names Mother Kali and Bhairo Baba; "nibura" is unclear, so the full meaning is uncertain.
+An offering is made to Bhawani, but "garwa" is unclear.
+Names Mother Kali and Bhairo Baba; "nibura" is unclear, so the full meaning is uncertain.
+Likely: Oh, rota is offered to Hanuman.
+O great, wise sage.
+Likely: Oh, rota is offered to Hanuman.
+O great, wise sage.`,
+  },
+  "phoolon-se-tum-hasna-seekho-eshwar-persaud": {
+    title: "Phoolon se tum hasna seekho",
+    alternate_title: "Phoolon Se · Chutney · 2017",
+    artist_version: "Eshwar Persaud",
+    audio_url: "https://www.youtube.com/watch?v=n3XXFsFf2qs",
+    youtube_url: "https://www.youtube.com/watch?v=n3XXFsFf2qs",
+    thumbnail_url: "https://i.ytimg.com/vi/n3XXFsFf2qs/hqdefault.jpg",
+    cover_url: "https://i.ytimg.com/vi/n3XXFsFf2qs/hqdefault.jpg",
+    mini_cover_url: "https://i.ytimg.com/vi/n3XXFsFf2qs/hqdefault.jpg",
+    display_order: 531,
+    category_slugs: ["general", "satsang", "bhajan", "devotion", "hindi"],
+    meaning:
+      "Eshwar Persaud’s 2017 chutney of Phoolon se tum hasna seekho. The sheet supplied for this recording asks the listener to learn laughter from flowers, song from the bees, and from the sun how to rise and awaken others. Smoke, wind, trees, mehendi, leaves, needle and thread, the rooster, and the fish each give one lesson. In Chutney Bhajan.",
+    roman_lyrics: `## Refrain
+
+Phulo' se tum hasna seekho, bhavro' se tum gana.
+Suraj ki kirano' se seekho, jagana aur jagana, jagana aur jagana.
+
+## Verse 1
+
+Dhue' se tum sare seekho, u'chi (unchi) manzil jana [ai]. (2)
+Vayu ki jho'ke se seekho, ayu ki jho'ke se seekho;
+harakat me' le ana, jagana aur jagana. (Refrain)
+
+## Verse 2
+
+Vriksho' (vrikshon) ki dali se seekho, phal pakar jhuk jana. (2)
+Mehandi ke patto' se seekho, mehandi ke patto' se seekho;
+pis pis rang charhana, jagana aur jagana. (Refrain)
+
+## Verse 3
+
+Patte aur pero' (peron) se seekho, dukh me' dhir bandhana. (2)
+Dhage aur sui se seekho (2), bichhure gale lagana, jagana aur jagana. (Ref)
+
+## Verse 4
+
+Murgo' (murgon) ki boli se seekho, prata Prabhu gun gana. (2)
+Pani ki machhali se seekho, pani ki machhali se seekho;
+dharma ke hit mar jana, jagana aur jagana. (Refrain)`,
+    translation: `## Refrain
+
+Learn from the flowers how to laugh, and from the bumblebees how to sing.
+Learn from the sun's rays how to rise and shine early, and to awaken others too.
+
+## Verse 1
+
+Learn from smoke how to rise to a higher destination. (2)
+Learn from the gust of the wind, learn from the gust of the wind;
+Bring that into motion, and rise and awaken others. (Refrain)
+
+## Verse 2
+
+Learn from the branches of the trees how they lower their fruit-laden limbs, to serve with humility and be generous. (2)
+Learn from the mehendi leaves, learn from the mehendi leaves;
+Ground down, they pass their colour onto what grinds them, and rise and awaken others. (Refrain)
+
+## Verse 3
+
+Learn from the leaves and trees how to stay calm in the face of trouble. (2)
+Learn from the needle and thread how to embrace and bring the separated together, and rise and awaken others. (Ref)
+
+## Verse 4
+
+Learn from the roosters' crowing how to praise the Lord in the morning. (2)
+Learn from the fish in the water, learn from the fish in the water;
+Suffer for the sake of righteousness, and rise and awaken others. (Refrain)`,
+  },
+  "karam-gati-taare-se-balgobinsingh-lalljee": {
+    title: "Karam gati taare se",
+    alternate_title: "Karamgati Taare Se · Guyanese thumri · live in Suriname",
+    artist_version: "Balgobinsingh Lalljee",
+    audio_url: "https://www.youtube.com/watch?v=sv8wB92IHpM",
+    youtube_url: "https://www.youtube.com/watch?v=sv8wB92IHpM",
+    thumbnail_url: "https://i.ytimg.com/vi/sv8wB92IHpM/hqdefault.jpg",
+    cover_url: "https://i.ytimg.com/vi/sv8wB92IHpM/hqdefault.jpg",
+    mini_cover_url: "https://i.ytimg.com/vi/sv8wB92IHpM/hqdefault.jpg",
+    display_order: 532,
+    category_slugs: ["general", "satsang", "bhajan", "devotion", "hindi"],
+    meaning:
+      "Balgobinsingh Lalljee, dholak by Tuara. A Guyanese thumri, live in Suriname. The year is given as around 1975, and that date is uncertain. The sheet is the hearing supplied for this recording. The opening, sari, nathi chali, the queen's line, mar gat, ke thani, and the line about a lakh stay unclear. Bhajan Sangrah 471, raga Bihag, tala tintal, prints a shorter song on the refrain karam gati taare naahi tere, with different verses. Those printed lines are not mixed into this sheet. In Chutney Bhajan.",
+    roman_lyrics: `## Opening
+
+He kuchh karani, kuchh karam gati; kuchh pur bujhati bhag.
+Jambu bole ya gati bhai, jambu bole ya gati bhai; ab kya bologe kag.
+
+## Verse 1
+
+Chahe garib, chahe ko-i dhani; karam gati, tare dekho nahi' tari.
+Chahe garib, dekho chahe dhani; chahe garib, aji chahe dhani.
+Karam gati, tare nahi' tari re; karam gati. (Ai u ra iu)
+
+## Verse 2
+
+Karam gati, karam gati sari; aji nathi chali.
+Karam gati sari, nathi chali; karam gati, karam gati.
+Karam gati, karam gati sari; dekho nathi chali, karam gati.
+
+## Verse 3
+
+Satyug me' bhayo raja Harishchandra; satya hi satya kari. (2)
+Rani dil bit gaye puchh kabhi dekhi; rani dil bit gaye puchh kabhi dekhi.
+Mar gat bich pari re pari, mar gat bich pari re pari;
+Karam gati, karam gati, tare dekho nahi' tari.
+
+## Verse 4
+
+Adi.. Ramchandra Dasharath ka beta, kande me' dhanush dhari. (2)
+Sita haran maran Dasharath ki (2); Sita haran maran Dasharath ki.
+Bipata ke bipata pari, bipata ke bipata pari;
+Karam gati, tare dekho nahi' tari; karam gati.
+
+## Verse 5
+
+Ke thani Ravan bhaiyo raja sona ke Lanka gehri. (2)
+Ek lakha mud me' savala ka nathi, lakari ko una dhari re dhari;
+Karam gati, karam gati, tare dekho nahi' tari.
+
+## Rela
+
+Karam gati chahe garib, chahe dhani;
+dekho chahe garib, aji chahe dhani;
+Karam gati, tare nahi' tari re; karam gati.
+Karam gati, karam gati; karam gati, karam gati.
+Karam gati, tare nahi' tari re; karam gati!`,
+    translation: `## Opening
+
+Some doing, and the course of karma; "kuchh pur bujhati bhag" is unclear.
+"Jambu bole ya gati bhai" is unclear, twice; now what will the crow say?
+
+## Verse 1
+
+Whether poor, or someone wealthy; see, the course of karma is not turned aside.
+Whether poor, see, or wealthy; whether poor, indeed, or wealthy.
+The course of karma is not turned aside; the course of karma. (Ai u ra iu)
+
+## Verse 2
+
+The course of karma, the course of karma; "sari" and "aji nathi chali" are unclear.
+"Karam gati sari, nathi chali" is unclear; the course of karma, the course of karma.
+The course of karma, the course of karma; see, "nathi chali" is unclear, the course of karma.
+
+## Verse 3
+
+In the Satya age there was King Harishchandra; he held to truth alone. (2)
+"Rani dil bit gaye puchh kabhi dekhi" is unclear.
+"Mar gat bich pari" is unclear.
+The course of karma, the course of karma; see, it is not turned aside.
+
+## Verse 4
+
+A lead-in, then Ramchandra, son of Dasharath, took the bow upon his shoulder. (2)
+The taking of Sita, and the death of Dasharath (2); the taking of Sita, and the death of Dasharath.
+Calamity upon calamity fell, calamity upon calamity fell;
+The course of karma, see, it is not turned aside; the course of karma.
+
+## Verse 5
+
+"Ke thani" is unclear; Ravana became king of deep golden Lanka. (2)
+"Ek lakha mud me' savala ka nathi, lakari ko una dhari" is unclear.
+The course of karma, the course of karma; see, it is not turned aside.
+
+## Rela
+
+The course of karma, whether poor or wealthy;
+See, whether poor, indeed, or wealthy;
+The course of karma is not turned aside; the course of karma.
+The course of karma, the course of karma; the course of karma, the course of karma.
+The course of karma is not turned aside; the course of karma!`,
   },
 };
 

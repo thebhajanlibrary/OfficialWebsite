@@ -6,7 +6,7 @@ import { BhajanList } from "@/components/bhajan/BhajanList";
 import { CollectionQueueActions } from "@/components/bhajan/CollectionQueueActions";
 import { RelatedCollections } from "@/components/layout/RelatedCollections";
 import { getBhajans, getFolderWithBhajans, isWeddingBhajan, resolvePlayQueueTracks } from "@/lib/queries";
-import { getFolder, isIndexableFolder } from "@/lib/folders";
+import { getFolder } from "@/lib/folders";
 import { getWeddingSongs } from "@/lib/chutney";
 import { TRADITIONAL_CHUTNEY_ENABLED } from "@/lib/features";
 import { bhajanPlayHref, encodePlayQueue } from "@/lib/play-queue";
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ),
     path: `/folders/${folder.slug}`,
     image: folder.cover_url,
-    index: isIndexableFolder(folder),
+    index: false,
   });
 }
 

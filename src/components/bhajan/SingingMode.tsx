@@ -52,7 +52,6 @@ export function SingingMode({
             devanagari={current.devanagari_lyrics}
             large
             dark
-            showTranslationDefault={false}
           />
         </div>
 

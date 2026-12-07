@@ -605,19 +605,28 @@ He is shelter of the helpless
 Friend of devotees in every age
 Remember Ram with joy in the heart`,
 
-  "brij-karat-bihari-shyam": `## Tek
+  "brij-karat-bihari-shyaam": `In Braj, Bihari Shyam is at play
+Radha, the two of them
 
-In Brij, Bihari Shyam plays
+Joy sounds through the city of the gods
+The tabla sounds
+Every step keeps the beat
+The sitar plays
 
-## Pad
+Lap after lap of abir
+A platter full of saffron
+Such play is raised in Braj
+It becomes a cloud of colour
 
-With Radha and the sakhis he sports
-Colours and songs fill the groves
-In Brij, Bihari Shyam plays
+The dhol and manjira play
+And the kartal
+In the midst the gopis dance
+The last of that line is unclear
 
-Flute sounds, hearts are drawn
-The gopis forget home and path
-In Brij, Bihari Shyam plays`,
+All the gopis meet and sing
+Braj becomes a rose garden
+Sur Shyam, O lord
+Now bring us across`,
 
   "mohan-mohi-jaai-de-jamuna": `Mohan, let me go — I must fetch Yamuna water
 

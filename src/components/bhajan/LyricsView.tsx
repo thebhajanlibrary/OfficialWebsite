@@ -11,8 +11,6 @@ type Props = {
   large?: boolean;
   /** Dark theme styles for singing mode */
   dark?: boolean;
-  /** Start with English translation visible (default true) */
-  showTranslationDefault?: boolean;
   /** Distraction-free layout, controlled by the song page */
   reading?: boolean;
   onReadingChange?: (next: boolean) => void;
@@ -130,11 +128,9 @@ export function LyricsView({
   devanagari,
   large = false,
   dark = false,
-  showTranslationDefault = true,
   reading = false,
   onReadingChange,
 }: Props) {
-  const [showTranslation, setShowTranslation] = useState(showTranslationDefault);
   const [showHindi, setShowHindi] = useState(true);
   const [size, setSize] = useState<LyricSize>("md");
 
@@ -233,16 +229,7 @@ export function LyricsView({
           aria-label="Lyric scripts"
         >
           <span className={chipOn}>Roman</span>
-          {hasTranslation && (
-            <button
-              type="button"
-              onClick={() => setShowTranslation((v) => !v)}
-              className={showTranslation ? chipOn : chipIdle}
-              aria-pressed={showTranslation}
-            >
-              English
-            </button>
-          )}
+          {hasTranslation && <span className={chipOn}>English</span>}
           {hasHindi && (
             <button
               type="button"
@@ -340,7 +327,7 @@ export function LyricsView({
               {line.roman.trim() ? (
                 <p className={romanClass}>{line.roman}</p>
               ) : null}
-              {showTranslation && line.translation.trim() ? (
+              {line.translation.trim() ? (
                 <p className={transClass}>{line.translation}</p>
               ) : null}
               {showHindi && line.devanagari.trim() ? (

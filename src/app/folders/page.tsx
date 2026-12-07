@@ -8,7 +8,6 @@ export const metadata = pageMeta({
   description:
     "Browse Bhajan Library collections for chutney-style bhajan, aarti, garba, festivals, and special occasions.",
   path: "/folders",
-  index: true,
 });
 
 export default async function FoldersPage() {

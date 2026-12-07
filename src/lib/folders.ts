@@ -61,6 +61,7 @@ export const HYMN_FOLDERS: HymnFolder[] = [
       "gauri-puja-dropati",
       "ho-dja-ram-nam-ramdew-chaitoe",
       "kahawa-se-aayo-bhagwane-xstatixz",
+      "kahawa-se-aaye-bhawani-rayendredoebe-kalpoe",
       "kanha-moerlie-bedja-ramdew-chaitoe",
       "koi-na-banai-ramdew-chaitoe",
       "mai-ramta-jogi-raam-ramdew-chaitoe",
@@ -73,6 +74,8 @@ export const HYMN_FOLDERS: HymnFolder[] = [
       "rako-ladj-hamarie-ramdew-chaitoe",
       "nahi-chahiye-rang-mahal-dewindersingh-sewnath",
       "munni-munni",
+      "phoolon-se-tum-hasna-seekho-eshwar-persaud",
+      "karam-gati-taare-se-balgobinsingh-lalljee",
     ],
   },
   {
