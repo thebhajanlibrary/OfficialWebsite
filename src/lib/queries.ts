@@ -140,7 +140,7 @@ function mapBhajan(
     video_credit: content.video_credit ?? null,
     player_cover_aspect: content.player_cover_aspect ?? undefined,
     categories: resolvedCategories,
-  });
+  };
 }
 
 function resolveContentCategories(
@@ -209,7 +209,7 @@ function localBhajanFromContent(
     video_credit: content.video_credit ?? null,
     player_cover_aspect: content.player_cover_aspect ?? undefined,
     categories: resolveContentCategories(content, categoryIndex),
-  });
+  };
 }
 
 function mergeLocalBhajans(
